@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="CalculateAge/CalculateAge.csproj" Id="122cd44f-ef91-43ff-92cd-9b2b74cf8bf2" />
   <Project Path="ControlFlow.Tests/ControlFlow.Tests.csproj" Id="0f95f322-395b-4b5f-9602-c9e77a9960df" />
   <Project Path="ControlFlow/ControlFlow.csproj" Id="7eda842b-d192-48f6-8d56-d12d865dbb3c" />
   <Project Path="DataTypes/DataTypes.csproj" Id="1d4a4081-41ff-478e-9809-6dd97a88e3ea" />
@@ -6,4 +7,5 @@
   <Project Path="ErrorsAndExceptions/ErrorsAndExceptions.csproj" Id="67ce7c28-bea7-4fdf-b434-70932e449175" />
   <Project Path="Intro/Intro.csproj" />
   <Project Path="LanguageFundamentals/LanguageFundamentals.csproj" Id="4bed7069-933f-4405-90f2-144fe09df687" />
+  <Project Path="StringsAndRegex/StringsAndRegex.csproj" Id="82ffc68c-156e-45af-8310-46bcf3a11092" />
 </Solution>
