@@ -9,6 +9,7 @@
   <Project Path="EncapsulationExample/EncapsulationExample.csproj" Id="89037713-7d3f-4d61-9105-234e4f0ba6b2" />
   <Project Path="ErrorsAndExceptions/ErrorsAndExceptions.csproj" Id="67ce7c28-bea7-4fdf-b434-70932e449175" />
   <Project Path="InheritanceExample/InheritanceExample.csproj" Id="3adcd98d-943e-4004-9b1c-5f5375a157c5" />
+  <Project Path="InterfacesExample/InterfacesExample.csproj" Id="1375d700-7dc2-4bcd-ae72-30568dc92553" />
   <Project Path="Intro/Intro.csproj" />
   <Project Path="LanguageFundamentals/LanguageFundamentals.csproj" Id="4bed7069-933f-4405-90f2-144fe09df687" />
   <Project Path="LinqExercises/LinqExercises.csproj" Id="52a90b19-ab3e-4067-9932-d4e250b0b211" />
