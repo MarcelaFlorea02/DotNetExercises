@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="AbstactisationExample/AbstactisationExample.csproj" Id="7dd8aef7-96cc-4300-bae8-da1a0f6fcd80" />
   <Project Path="CalculateAge/CalculateAge.csproj" Id="122cd44f-ef91-43ff-92cd-9b2b74cf8bf2" />
   <Project Path="ClassesAndObjects/ClassesAndObjects.csproj" Id="7d41b87f-af40-4b76-b5f5-d2a0705b9001" />
   <Project Path="Collections/Collections.csproj" Id="a3b566a1-22cc-4062-8679-69ea6671e79f" />
